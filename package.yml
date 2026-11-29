@@ -1,5 +1,5 @@
 package: community.lazycat.app.moocup
-version: 1.0.50
+version: 1.0.53
 name: Moocup
 description: Stunning screenshots in seconds
 min_os_version: 1.5.0
